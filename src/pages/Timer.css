@@ -1,0 +1,65 @@
+.timer-page {
+  padding: 24px 16px;
+}
+
+.timer-header {
+  margin-bottom: 24px;
+}
+
+.timer-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.timer-icon {
+  font-size: 32px;
+}
+
+.timer-subtitle {
+  font-size: 16px;
+  color: #757575;
+}
+
+.timer-empty-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px;
+  text-align: center;
+  min-height: 400px;
+}
+
+.timer-empty-illustration {
+  font-size: 80px;
+  margin-bottom: 24px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.timer-empty-page h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.timer-empty-page p {
+  font-size: 16px;
+  color: #757575;
+  margin-bottom: 32px;
+}
+
